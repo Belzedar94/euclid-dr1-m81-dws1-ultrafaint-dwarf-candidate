@@ -1,0 +1,771 @@
+{
+  "schema_version": "3.0",
+  "utc_timestamp": "2026-12-19T05:18:45Z",
+  "target_ra_deg": 147.726293,
+  "target_dec_deg": 65.471301,
+  "scope_statement": "No published counterpart identified as a candidate system in the described searches as of UTC timestamp; individual field stars/sources exist in survey catalogs, and these searches do not guarantee absence from unindexed figures, non-tabular binary archives, or private catalogs.",
+  "checks": {
+    "simbad_harvard_3am": {
+      "http": 200,
+      "status": "ok",
+      "n_rows": 5,
+      "n_within_18as": 0,
+      "n_galaxies_3am": 2,
+      "nearest_sep_as": 20.93,
+      "rows": [
+        {
+          "main_id": "DESI J147.7167+65.4755",
+          "otype": "QSO",
+          "ra": 147.716731,
+          "dec": 65.47555,
+          "redshift": 1.9211,
+          "sep_as": 20.93
+        },
+        {
+          "main_id": "DESI J147.6821+65.4511",
+          "otype": "QSO",
+          "ra": 147.6821,
+          "dec": 65.451178,
+          "redshift": 1.03364,
+          "sep_as": 98.05
+        },
+        {
+          "main_id": "DESI J147.6598+65.4751",
+          "otype": "QSO",
+          "ra": 147.659853,
+          "dec": 65.475112,
+          "redshift": 2.45177,
+          "sep_as": 100.23
+        },
+        {
+          "main_id": "SDSS J095109.36+652730.9",
+          "otype": "G",
+          "ra": 147.789013,
+          "dec": 65.458586,
+          "redshift": 0.0743,
+          "sep_as": 104.34
+        },
+        {
+          "main_id": "SDSS J095058.47+653010.5",
+          "otype": "G",
+          "ra": 147.743607,
+          "dec": 65.502964,
+          "redshift": 0.03308,
+          "sep_as": 116.89
+        }
+      ]
+    },
+    "ned_3am": {
+      "http": 200,
+      "n_rows_3am": 136,
+      "min_sep_as": 10.66,
+      "n_within_10as": 0,
+      "n_within_11as": 1,
+      "nearest_entries": [
+        {
+          "prefname": "SDSS J095055.78+652811.2",
+          "pretype": "G",
+          "ra": 147.732417,
+          "dec": 65.469784,
+          "z": null,
+          "sep_as": 10.66
+        },
+        {
+          "prefname": "SDSS J095057.61+652818.8",
+          "pretype": "G",
+          "ra": 147.740061,
+          "dec": 65.471902,
+          "z": null,
+          "sep_as": 20.69
+        },
+        {
+          "prefname": "WISEA J095052.08+652832.8",
+          "pretype": "*",
+          "ra": 147.716716,
+          "dec": 65.47557,
+          "z": 1.845,
+          "sep_as": 21.0
+        },
+        {
+          "prefname": "WISEA J095053.78+652837.8",
+          "pretype": "*",
+          "ra": 147.724071,
+          "dec": 65.477393,
+          "z": null,
+          "sep_as": 22.18
+        },
+        {
+          "prefname": "WISEA J095050.73+652828.6",
+          "pretype": "G",
+          "ra": 147.711765,
+          "dec": 65.474691,
+          "z": null,
+          "sep_as": 24.91
+        },
+        {
+          "prefname": "SDSS J095058.36+652822.9",
+          "pretype": "G",
+          "ra": 147.74319,
+          "dec": 65.473031,
+          "z": null,
+          "sep_as": 26.01
+        }
+      ],
+      "pos_ctrl_kkh57_found": true
+    },
+    "noirlab_ls_tractor": {
+      "ls_dr9.tractor": {
+        "http": 200,
+        "n_within_10as": 0,
+        "min_sep_as": 11.535,
+        "nearest_record": {
+          "release": 9011,
+          "brickid": 632023,
+          "brickname": "1480p655",
+          "objid": 129,
+          "type": "REX",
+          "shape_r_as": 0.3963
+        }
+      },
+      "ls_dr10.tractor": {
+        "http": 200,
+        "n_within_10as": 0,
+        "min_sep_as": 11.535,
+        "nearest_record": {
+          "release": 9011,
+          "brickid": 632023,
+          "brickname": "1480p655",
+          "objid": 129,
+          "type": "REX",
+          "shape_r_as": 0.3963
+        }
+      },
+      "dr9_dr10_shared_north_brick": true
+    },
+    "vizier_strict": {
+      "valid_8_extragalactic_catalogs": {
+        "PGC": {
+          "source": "VII/237/pgc",
+          "scope": "All-sky galaxy catalog",
+          "target_3am": {
+            "source": "VII/237/pgc",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 148.8882,
+            "dec": 69.0653,
+            "status": "ok_hits",
+            "n_rows": 1,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "UNGC_LVG_Karachentsev13": {
+          "source": "J/AJ/145/101",
+          "scope": "Updated Nearby Galaxy Catalog (Local Volume)",
+          "target_3am": {
+            "source": "J/AJ/145/101",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 150.0642,
+            "dec": 63.1837,
+            "status": "ok_hits",
+            "n_rows": 1,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "ELVES_Carlsten22": {
+          "source": "J/ApJ/933/47",
+          "scope": "ELVES Local Volume host satellites (includes M81)",
+          "target_3am": {
+            "source": "J/ApJ/933/47",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 151.2804,
+            "dec": 66.555,
+            "status": "ok_hits",
+            "n_rows": 2,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 1
+              },
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "SMUDGes_V_Zaritsky23": {
+          "source": "J/ApJS/267/27",
+          "scope": "SMUDGes ultra-diffuse galaxy catalog",
+          "target_3am": {
+            "source": "J/ApJS/267/27",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 0.00704,
+            "dec": 32.86149,
+            "status": "ok_hits",
+            "n_rows": 1,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "SGA2020_Moustakas23": {
+          "source": "J/ApJS/269/3",
+          "scope": "Siena Galaxy Atlas 2020 (Legacy Surveys)",
+          "target_3am": {
+            "source": "J/ApJS/269/3",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 148.8882,
+            "dec": 69.0653,
+            "status": "ok_hits",
+            "n_rows": 1,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "Paudel23_dE": {
+          "source": "J/ApJS/265/57",
+          "scope": "Low-surface-brightness early-type dwarfs",
+          "target_3am": {
+            "source": "J/ApJS/265/57",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 186.6337,
+            "dec": 12.9461,
+            "status": "ok_hits",
+            "n_rows": 2,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 2
+              }
+            ]
+          }
+        },
+        "Muller19_CenA": {
+          "source": "J/A+A/629/A18",
+          "scope": "Centaurus A group dwarfs (service/schema test; outside M81)",
+          "target_3am": {
+            "source": "J/A+A/629/A18",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 198.98333,
+            "dec": -45.75056,
+            "status": "ok_hits",
+            "n_rows": 3976,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 2
+              },
+              {
+                "table": "default",
+                "n_rows": 3973
+              },
+              {
+                "table": "default",
+                "n_rows": 1
+              }
+            ]
+          }
+        },
+        "MATLAS_Habas20": {
+          "source": "J/MNRAS/491/1901",
+          "scope": "MATLAS Table 1 MegaCam ETG observations (not full dwarf table)",
+          "target_3am": {
+            "source": "J/MNRAS/491/1901",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          },
+          "pos_ctrl_5am": {
+            "ra": 146.472233,
+            "dec": -0.269122,
+            "status": "ok_hits",
+            "n_rows": 2,
+            "tables": [
+              {
+                "table": "default",
+                "n_rows": 2
+              }
+            ]
+          }
+        }
+      },
+      "cluster_and_dust_4_catalogs": {
+        "Abell_Clusters": {
+          "source": "VII/110A",
+          "radius_am": 3.0,
+          "target": {
+            "source": "VII/110A",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          }
+        },
+        "Wen12_Clusters": {
+          "source": "J/ApJS/199/34",
+          "radius_am": 5.0,
+          "target": {
+            "source": "J/ApJS/199/34",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          }
+        },
+        "Zou21_Clusters": {
+          "source": "J/ApJS/253/56",
+          "radius_am": 10.0,
+          "target": {
+            "source": "J/ApJS/253/56",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          }
+        },
+        "Dobashi_DarkClouds": {
+          "source": "VII/244",
+          "radius_am": 5.0,
+          "target": {
+            "source": "VII/244",
+            "http": 200,
+            "status": "ok_zero",
+            "n_rows": 0,
+            "tables": []
+          }
+        }
+      },
+      "negative_parser_self_tests": {
+        "Chiboucas09_NOT_IN_VIZIER": {
+          "source": "J/AJ/137/3009",
+          "http": 200,
+          "status": "catalog_not_in_vizier",
+          "info_errors": [
+            "#INFO\tError=Table or Catalog not found: J/AJ/137/3009"
+          ],
+          "n_rows": null,
+          "tables": []
+        },
+        "Chiboucas13_NOT_IN_VIZIER": {
+          "source": "J/AJ/146/126",
+          "http": 200,
+          "status": "catalog_not_in_vizier",
+          "info_errors": [
+            "#INFO\tError=Table or Catalog not found: J/AJ/146/126"
+          ],
+          "n_rows": null,
+          "tables": []
+        }
+      }
+    },
+    "arxiv_nov_dec_2026_pdfs": {
+      "n_matching_titles_listed": 79,
+      "n_pdfs_scanned": 30,
+      "n_true_nov_dec_2026": 30,
+      "n_total_pages_scanned": 681,
+      "n_target_hits": 0,
+      "pos_ctrl_2611_16025_ok": true,
+      "papers": [
+        {
+          "arxiv_id": "2611.16025",
+          "month": "2026-11",
+          "n_pages": 21,
+          "sha256": "01674f63adf50e4a7d78e9135ed9f40438c76b24a8ac2ffb8b8bb2cd1d7339d3",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": true
+        },
+        {
+          "arxiv_id": "2612.17248",
+          "month": "2026-12",
+          "n_pages": 18,
+          "sha256": "ddc18adaa74d950817b91fce8c6df95e672df06d7cc13584b90f7ae4ba1637a9",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.00224",
+          "month": "2026-11",
+          "n_pages": 25,
+          "sha256": "0b0409ce0a4291ccce364193b1655e9320d30441ef755bf81d7891c07ebec390",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.02860",
+          "month": "2026-11",
+          "n_pages": 21,
+          "sha256": "1df2084ae785bf369e1440d5aa64ced0981e76ce3ee1947f3a3cbcbce7bbf96f",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.05482",
+          "month": "2026-11",
+          "n_pages": 21,
+          "sha256": "1b594a90f7ca36b3b34755316ab80b0bbc1408fff2bbad0082bebcb77e7c5284",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.05484",
+          "month": "2026-11",
+          "n_pages": 17,
+          "sha256": "3418d3469b92a97fe90dfbc715847b0c19856b289462965e23fb0af500fdc419",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.05589",
+          "month": "2026-11",
+          "n_pages": 25,
+          "sha256": "3df88e1dbe7eb0ea63f59b36da9fd8ba0aee509aa595c9cc9f4002c4b4057d91",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.06304",
+          "month": "2026-11",
+          "n_pages": 12,
+          "sha256": "b6ad792a2ff91be220e88cbd0a4219670152419469f31c9e98f887339162808e",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.06667",
+          "month": "2026-11",
+          "n_pages": 16,
+          "sha256": "ede02648220eb07826037302929debbffbd6df3aab39d62c77dd68ff62b1484d",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.07044",
+          "month": "2026-11",
+          "n_pages": 18,
+          "sha256": "c9550b5562d428d8373230dea5a8613a6ef4fee5d18c64cbfcf9d297a640594a",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.08648",
+          "month": "2026-11",
+          "n_pages": 6,
+          "sha256": "975c9a1932c14a99eeda06c6c761733656240bbbf396a1c3c928fa28df64447a",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.10127",
+          "month": "2026-11",
+          "n_pages": 24,
+          "sha256": "7ce1bfd782d77fff286c73264f968bc9286571b935514458d06b3e892296e31a",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15740",
+          "month": "2026-11",
+          "n_pages": 59,
+          "sha256": "c44fad1f9f31d059348115e823aeeb2b5ff0970dcc3b7a70a6d1677287044312",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15877",
+          "month": "2026-11",
+          "n_pages": 25,
+          "sha256": "0b1ae443f1c2278cefd6af31084f7864ea377903fd643a2c810e41e72909358c",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15883",
+          "month": "2026-11",
+          "n_pages": 28,
+          "sha256": "1e0ff6a2157e399936b7140fc3d4352be470999992dc1c683eae086509478489",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15886",
+          "month": "2026-11",
+          "n_pages": 23,
+          "sha256": "0002fdc765bed65779e95c65ad0d7feeff49d94151f28084965a1e5c7929cb95",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15888",
+          "month": "2026-11",
+          "n_pages": 29,
+          "sha256": "61ea2b69e4231e10cb3a73614cc7301c89ac8eb9cc208da4218bc2a6e88420a9",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15890",
+          "month": "2026-11",
+          "n_pages": 18,
+          "sha256": "258d8153a67400b69b89b1f002763342c9c7cc4a765530f6f26cdb35f6e4dca4",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15891",
+          "month": "2026-11",
+          "n_pages": 15,
+          "sha256": "f4a0bbb1986a3b005180eefc232402c25a3fcf5073bde5e64895f8f22fc39ed4",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.15987",
+          "month": "2026-11",
+          "n_pages": 30,
+          "sha256": "7692a9b4ae23313ded42766d9652d1c61d2a47e3d76739b0eda5ed7b72a22fe5",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16109",
+          "month": "2026-11",
+          "n_pages": 29,
+          "sha256": "51d139c412e90cc20d2c12531200f5a42de3d6d878b8bc0c620a1f4e06fa6a2c",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16119",
+          "month": "2026-11",
+          "n_pages": 20,
+          "sha256": "aa974b97f6e83498bb4e010e3cb2d24c663b549e69b2d4a194931af5b2841a69",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16444",
+          "month": "2026-11",
+          "n_pages": 17,
+          "sha256": "7964e0e5a7fc5a2394df4dd4edca58ce74a8cfac1679781ed7e9194915a4f406",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16480",
+          "month": "2026-11",
+          "n_pages": 25,
+          "sha256": "f2c3844742366ba7054cac1542e598f24023ffec0cbe100b858309c1782aee61",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16486",
+          "month": "2026-11",
+          "n_pages": 15,
+          "sha256": "70b79ee4e2fe6f2eca962ac51ce7f6e297705c348e18b204b6b5328385000dc6",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16494",
+          "month": "2026-11",
+          "n_pages": 25,
+          "sha256": "9e47a20cdf85f9e3da59b17177c8260e5fad0f8f530621cfec5ffa8d58296919",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16504",
+          "month": "2026-11",
+          "n_pages": 18,
+          "sha256": "95097c36ba44bde99131e0769841e8b57c398354cde530121ae6800a071b1f23",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16510",
+          "month": "2026-11",
+          "n_pages": 11,
+          "sha256": "d3737995e3e27d56227c1d754a3fcb4604900380e76f8fafc11b827d47faff3e",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16533",
+          "month": "2026-11",
+          "n_pages": 27,
+          "sha256": "135d99757da46251f5cede67dfc944737cfc00044a6b92ce82f46582cae0bfcd",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        },
+        {
+          "arxiv_id": "2611.16546",
+          "month": "2026-11",
+          "n_pages": 43,
+          "sha256": "2175aacd6c385a6023bfebb3ec0bb47ccbcd868278910d3455b0a627232758e2",
+          "target_hit": false,
+          "pos_ctrl_gatto_lvdw9": null
+        }
+      ]
+    },
+    "skydex_github": {
+      "tree_http": 200,
+      "tree_sha": "3bf675fad3f52122236f9282c50b15714c1be5f7",
+      "scan_scope": "Filename/path scan across all main findings/*.md & findings/code/**/*.csv + open PR titles + full-text content scan of all Euclid/M81/dwarf finding Markdown files on main",
+      "n_findings_md_paths": 2737,
+      "n_findings_code_csv_paths": 3669,
+      "n_euclid_dwarf_md_fulltext_scanned": 25,
+      "pos_ctrl_euclid_m81_present": true,
+      "target_path_hits": [],
+      "target_fulltext_hits": [],
+      "open_prs_http": 200,
+      "open_prs": [
+        {
+          "number": 2304,
+          "title": "Add finding: HD 70573 b - Gaia DR4 epochs inconsistent with the proposed 852-day companion (hunt gaia-dr4-known-exoplanet-astrometry)"
+        },
+        {
+          "number": 2176,
+          "title": "Add finding: Gaia DR4 2193239588173870464 (2+2 quadruple candidate)"
+        }
+      ],
+      "matching_open_prs": []
+    },
+    "zenodo": {
+      "http": 200,
+      "n_records_checked": 25,
+      "n_target_title_hits": 0,
+      "pos_ctrl_25240276_ok": true,
+      "records": [
+        {
+          "id": 17380365,
+          "title": "Ultracool dwarf Science with MachIne LEarning (USMILE). I. Scalable Tree-Based Models for Photometric Spectral Classification and New Discoveries from LSST Data Preview 1 and Euclid Quick Data Release 1"
+        },
+        {
+          "id": 3369786,
+          "title": "The Saga of M81: A Massive Stellar Halo in Formation"
+        },
+        {
+          "id": 20596018,
+          "title": "Studying Ultracool Dwarfs with Updated ATMO Atmospheric Models"
+        },
+        {
+          "id": 25146627,
+          "title": "Roman WFI faint high-proper-motion sources - supporting data"
+        },
+        {
+          "id": 5984242,
+          "title": "The Thirteen Books of the Elements. Volume 3. Books 10-13. Translated from the text of Heiberg. By Thomas L. Heath"
+        },
+        {
+          "id": 4426490,
+          "title": "Small-scale cosmology with satellite galaxies in the Nancy Grace Roman Space Telescope Era"
+        },
+        {
+          "id": 10269250,
+          "title": "PPSH-41"
+        },
+        {
+          "id": 5984056,
+          "title": "The Thirteen Books of the Elements. Volume 2. Books 3-9. Translated from the text of Heiberg. By Thomas L. Heath"
+        },
+        {
+          "id": 5983970,
+          "title": "The Thirteen Books of the Elements. Volume 1. Books 1-2. Translated from the text of Heiberg. By Thomas L. Heath"
+        },
+        {
+          "id": 24481419,
+          "title": "Probing Substellar Formation in a Feedback-Dominated Environment with Euclid"
+        },
+        {
+          "id": 15331841,
+          "title": "ENABLING INNOVATION IN RURAL DEVELOPMENT TO ACHIEVE SUSTAINABLE DEVELOPMENT GOALS"
+        },
+        {
+          "id": 23966820,
+          "title": "Deep Imaging of Brown Dwarfs and Exoplanets with MeerKAT, LOFAR, and Euclid"
+        },
+        {
+          "id": 25269728,
+          "title": "Thirteen candidate wide white dwarf pairs from Euclid DR1 and Gaia DR4"
+        },
+        {
+          "id": 8382335,
+          "title": "Investigating the role of interactions and mergers in driving the star-forming properties of dwarf galaxies in field and group environments"
+        },
+        {
+          "id": 17257350,
+          "title": "ATMO-ACCESS MS36 Workplan for strategic and sustainable access is prepared and communicated to all WPs"
+        }
+      ]
+    },
+    "euclid_dr1_spe_phz_cone": {
+      "http": 200,
+      "cone_radius_as": 160.0,
+      "n_mer_160as": 2533,
+      "n_spe_54as_true_cone": 62,
+      "n_spe_10as": 3,
+      "n_phz_65as": 501
+    },
+    "lvdb_frozen": {
+      "dwarf_all_sha256": "207a5129dd21396181fb16cad2435959989a84962d23d7b57c3d82d630367891",
+      "n_dwarfs_total": 940,
+      "nearest_dwarf_name": "Euclid LVDw DR1 9",
+      "nearest_dwarf_sep_arcmin": 68.6,
+      "n_gc_total": 619,
+      "nearest_gc_sep_as": 7417.1
+    }
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "hunt": "nearby-ultrafaint-resolved-galaxies",
+  "mission_scope": "Resolved-star ultrafaint dwarf galaxies within 0.3-4.5 Mpc in Euclid DR1 WIDE (LV host halos) & DEEP (unsearched by Gatto+26)",
+  "survey_coverage": {
+    "euclid_dr1_wide_lv_halos": {
+      "n_tiles": 912,
+      "approx_area_deg2": 228.0,
+      "hosts_covered": [
+        "M81/M82/NGC2976/NGC3077/IC2574/HolmII (3.4-4.0 Mpc)",
+        "NGC 4236 (4.45 Mpc)",
+        "NGC 7793 & UKS 2323-326 (2.2-3.9 Mpc)",
+        "NGC 1313 (4.07 Mpc)",
+        "ESO 245-005 & NGC 625 (3.9-4.4 Mpc)",
+        "Phoenix / Eridanus II region (0.4 Mpc)"
+      ],
+      "known_dwarfs_blindly_recovered": 70,
+      "failed_batches": 0
+    },
+    "euclid_dr1_deep_survey": {
+      "n_tiles": 1443,
+      "approx_area_deg2": 90.2,
+      "fields_covered": [
+        "EDF-S",
+        "EDF-N",
+        "EDF-F",
+        "COSMOS",
+        "EGS"
+      ],
+      "known_systems_blindly_recovered": [
+        "AM 1 (TS=416.5)"
+      ],
+      "new_systems_surviving_multitile_vetting": 0,
+      "failed_batches": 0
+    },
+    "rubin_rsp_status": "Not configured (scripts/rubin_keys.json is an ADES cryptographic signature keylist, not an RSP TAP token).",
+    "total_tiles_scanned": 2355,
+    "total_area_deg2": 318.2
+  },
+  "new_candidates": [
+    {
+      "id": "C1_M81_J0934p6924",
+      "display_name": "Euclid-M81-UFD1 (J0934+6924)",
+      "role": "NEW_CANDIDATE_TIER1",
+      "ra_deg": 143.52769,
+      "dec_deg": 69.3972,
+      "sexagesimal": "09h34m06.6s +69d23m49.9s",
+      "host_group": "M81 Group",
+      "sep_m81_deg": 1.93,
+      "r_proj_m81_kpc": 122.2,
+      "ebv_sfd": 0.1039,
+      "plummer_ts_mle": 77.13,
+      "plummer_sigma": 8.78,
+      "rh_arcmin": 0.222,
+      "rh_err_arcmin": 0.162,
+      "rh_pc": 269.0,
+      "ellipticity": 0.3,
+      "ellipticity_err": 0.22,
+      "pa_deg": 118.9,
+      "n_star_mle": 19.9,
+      "n_star_err": 5.7,
+      "n_on_rgb": 15,
+      "n_bg_rgb": 1.01,
+      "n_on_null": 4,
+      "n_bg_null": 0.28,
+      "dm_trgb": 28.1,
+      "dist_mpc": 4.16,
+      "M_V_calibrated": -8.09,
+      "brightest_rgb_IE0": [
+        24.43,
+        24.55,
+        24.79,
+        24.82,
+        24.86
+      ],
+      "simbad_3am": [],
+      "vizier_dwarfs_3am": [],
+      "ned_nearest": [
+        {
+          "name": "WISEA J093405.93+692347.4",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.08
+        },
+        {
+          "name": "WISEA J093403.94+692331.9",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.38
+        },
+        {
+          "name": "WISEA J093410.60+692409.3",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.48
+        }
+      ],
+      "gaia_dr4": {
+        "ok": true,
+        "n_1p5am": 6,
+        "core_0p6am": [
+          {
+            "sep_am": 0.08,
+            "ra": 143.52466,
+            "dec": 69.39641,
+            "G": 20.01,
+            "plx": 1.66,
+            "pmRA": -9.13,
+            "pmDE": -40.55
+          }
+        ],
+        "pm_std": [
+          4.15,
+          15.08
+        ]
+      },
+      "diagnostic_png": "plots/diag_C1_M81_J0934p6924.png",
+      "diffuse_vis_strict": {
+        "r_core_arcsec": 12.0,
+        "n_unmasked_core_px": 34655,
+        "diff_flux": 0.00014,
+        "snr": 0.82,
+        "mu_vis": 29.14
+      }
+    },
+    {
+      "id": "C3_M81_J0918p7217",
+      "display_name": "Euclid-M81-UFD2 (J0918+7217)",
+      "role": "NEW_CANDIDATE_TIER1",
+      "ra_deg": 139.6726,
+      "dec_deg": 72.28157,
+      "sexagesimal": "09h18m41.4s +72d16m53.7s",
+      "host_group": "M81 Group",
+      "sep_m81_deg": 4.42,
+      "r_proj_m81_kpc": 280.2,
+      "ebv_sfd": 0.0508,
+      "plummer_ts_mle": 62.08,
+      "plummer_sigma": 7.88,
+      "rh_arcmin": 0.288,
+      "rh_err_arcmin": 0.127,
+      "rh_pc": 357.0,
+      "ellipticity": 0.57,
+      "ellipticity_err": 0.19,
+      "pa_deg": 48.3,
+      "n_star_mle": 16.5,
+      "n_star_err": 4.5,
+      "n_on_rgb": 14,
+      "n_bg_rgb": 0.92,
+      "n_on_null": 2,
+      "n_bg_null": 0.35,
+      "dm_trgb": 28.15,
+      "dist_mpc": 4.26,
+      "M_V_calibrated": -7.93,
+      "brightest_rgb_IE0": [
+        24.21,
+        24.6,
+        24.6,
+        24.63,
+        24.92
+      ],
+      "simbad_3am": [],
+      "vizier_dwarfs_3am": [],
+      "ned_nearest": [
+        {
+          "name": "GALEXMSC J091839.84+721650.7",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.13
+        },
+        {
+          "name": "WISEA J091842.39+721644.2",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.17
+        },
+        {
+          "name": "WISEA J091839.15+721708.4",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.3
+        }
+      ],
+      "gaia_dr4": {
+        "ok": true,
+        "n_1p5am": 12,
+        "core_0p6am": [
+          {
+            "sep_am": 0.34,
+            "ra": 139.65447,
+            "dec": 72.28035,
+            "G": 15.66,
+            "plx": 0.9,
+            "pmRA": 9.49,
+            "pmDE": 0.18
+          },
+          {
+            "sep_am": 0.41,
+            "ra": 139.67332,
+            "dec": 72.27477,
+            "G": 18.56,
+            "plx": 0.7,
+            "pmRA": -9.08,
+            "pmDE": -11.75
+          },
+          {
+            "sep_am": 0.54,
+            "ra": 139.68935,
+            "dec": 72.28893,
+            "G": 17.34,
+            "plx": 0.99,
+            "pmRA": -4.69,
+            "pmDE": 0.29
+          }
+        ],
+        "pm_std": [
+          7.63,
+          15.81
+        ]
+      },
+      "diagnostic_png": "plots/diag_C3_M81_J0918p7217.png",
+      "diffuse_vis_strict": {
+        "r_core_arcsec": 15.0,
+        "n_unmasked_core_px": 18960,
+        "diff_flux": 0.000163,
+        "snr": 3.13,
+        "mu_vis": 28.97
+      }
+    },
+    {
+      "id": "C2_M81_J0945p7119",
+      "display_name": "Euclid-M81-UDG1 (J0945+7119)",
+      "role": "NEW_CANDIDATE_UDG_TIDAL",
+      "ra_deg": 146.40548,
+      "dec_deg": 71.31636,
+      "sexagesimal": "09h45m37.3s +71d18m58.9s",
+      "host_group": "M81 Group",
+      "sep_m81_deg": 2.4,
+      "r_proj_m81_kpc": 152.2,
+      "ebv_sfd": 0.0422,
+      "plummer_ts_mle": 86.15,
+      "plummer_sigma": 9.28,
+      "rh_arcmin": 1.283,
+      "rh_err_arcmin": 0.355,
+      "rh_pc": 1679.0,
+      "ellipticity": 0.74,
+      "ellipticity_err": 0.08,
+      "pa_deg": 44.2,
+      "n_star_mle": 49.4,
+      "n_star_err": 9.7,
+      "n_on_rgb": 29,
+      "n_bg_rgb": 3.24,
+      "n_on_null": 7,
+      "n_bg_null": 1.18,
+      "dm_trgb": 28.27,
+      "dist_mpc": 4.5,
+      "M_V_calibrated": -9.21,
+      "brightest_rgb_IE0": [
+        24.09,
+        24.72,
+        24.75,
+        24.83,
+        24.86
+      ],
+      "simbad_3am": [],
+      "vizier_dwarfs_3am": [],
+      "ned_nearest": [
+        {
+          "name": "WISEA J094537.51+711854.1",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.08
+        },
+        {
+          "name": "WISEA J094536.58+711905.6",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.13
+        },
+        {
+          "name": "WISEA J094539.93+711904.4",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.23
+        }
+      ],
+      "gaia_dr4": {
+        "ok": true,
+        "n_1p5am": 10,
+        "core_0p6am": [
+          {
+            "sep_am": 0.59,
+            "ra": 146.40658,
+            "dec": 71.3066,
+            "G": 20.03,
+            "plx": 0.53,
+            "pmRA": 7.15,
+            "pmDE": 0.74
+          }
+        ],
+        "pm_std": [
+          9.61,
+          9.45
+        ]
+      },
+      "diagnostic_png": "plots/diag_C2_M81_J0945p7119.png",
+      "diffuse_vis_strict": {
+        "r_core_arcsec": 22.0,
+        "diffuse_flux_px": 7.7e-05,
+        "diffuse_snr": 1.73,
+        "mu_vis_mag_arcsec2": 29.79
+      },
+      "c2_radial_context": {
+        "radial_rings": [
+          {
+            "ring": "0-0.5'",
+            "n": 18,
+            "surf_dens": 22.92
+          },
+          {
+            "ring": "0.5-1.0'",
+            "n": 25,
+            "surf_dens": 10.61
+          },
+          {
+            "ring": "1.0-1.5'",
+            "n": 21,
+            "surf_dens": 5.35
+          },
+          {
+            "ring": "1.5-2.0'",
+            "n": 17,
+            "surf_dens": 3.09
+          },
+          {
+            "ring": "2.0-3.0'",
+            "n": 39,
+            "surf_dens": 2.48
+          },
+          {
+            "ring": "3.0-4.0'",
+            "n": 78,
+            "surf_dens": 3.55
+          },
+          {
+            "ring": "4.0-5.5'",
+            "n": 140,
+            "surf_dens": 3.13
+          }
+        ],
+        "sep_d0944p71_am": 11.14,
+        "pa_to_d0944p71_deg": 333.3,
+        "sep_HolmI_am": 25.72
+      }
+    }
+  ],
+  "positive_controls_detailed": [
+    {
+      "id": "POS1_d0944p69",
+      "display_name": "d0944+69 (Chiboucas+09)",
+      "role": "POSITIVE_CONTROL",
+      "ra_deg": 146.09361,
+      "dec_deg": 69.21011,
+      "sexagesimal": "09h44m22.5s +69d12m36.4s",
+      "host_group": "M81 Group",
+      "sep_m81_deg": 1.01,
+      "r_proj_m81_kpc": 63.7,
+      "ebv_sfd": 0.0845,
+      "plummer_ts_mle": 74.39,
+      "plummer_sigma": 8.62,
+      "rh_arcmin": 0.276,
+      "rh_err_arcmin": 0.565,
+      "rh_pc": 348.0,
+      "ellipticity": 0.63,
+      "ellipticity_err": 0.14,
+      "pa_deg": 67.8,
+      "n_star_mle": 19.1,
+      "n_star_err": 16.0,
+      "n_on_rgb": 14,
+      "n_bg_rgb": 0.68,
+      "n_on_null": 6,
+      "n_bg_null": 0.38,
+      "dm_trgb": 28.19,
+      "dist_mpc": 4.34,
+      "M_V_calibrated": -8.12,
+      "brightest_rgb_IE0": [
+        24.47,
+        24.64,
+        24.74,
+        24.87,
+        24.92
+      ],
+      "simbad_3am": [
+        {
+          "id": "LEDA 5056933",
+          "otype": "G",
+          "sep_am": 0.0
+        },
+        {
+          "id": "SDSS J094435.41+691013.6",
+          "otype": "BiC",
+          "sep_am": 2.69
+        },
+        {
+          "id": "LEDA   27853",
+          "otype": "G",
+          "sep_am": 2.76
+        }
+      ],
+      "vizier_dwarfs_3am": [],
+      "ned_nearest": [
+        {
+          "name": "PGC1 0028630 NED036",
+          "type": "",
+          "z": "1",
+          "sep_am": 0.06
+        },
+        {
+          "name": "WISEA J094424.95+691239.3",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.23
+        },
+        {
+          "name": "WISEA J094419.35+691224.6",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.34
+        }
+      ],
+      "gaia_dr4": {
+        "ok": true,
+        "n_1p5am": 5,
+        "core_0p6am": [],
+        "pm_std": [
+          5.92,
+          3.76
+        ]
+      },
+      "diagnostic_png": "plots/diag_POS1_d0944p69.png",
+      "diffuse_vis_strict": {
+        "r_core_arcsec": 15.0,
+        "n_unmasked_core_px": 42657,
+        "diff_flux": 0.000232,
+        "snr": 2.03,
+        "mu_vis": 28.59
+      }
+    },
+    {
+      "id": "POS2_LVDw_DR1_1",
+      "display_name": "Euclid LVDw DR1 1 (Gatto+26)",
+      "role": "POSITIVE_CONTROL",
+      "ra_deg": 150.02737,
+      "dec_deg": 74.20417,
+      "sexagesimal": "10h00m06.6s +74d12m15.0s",
+      "host_group": "M81 Group",
+      "sep_m81_deg": 5.15,
+      "r_proj_m81_kpc": 326.4,
+      "ebv_sfd": 0.0192,
+      "plummer_ts_mle": 42.5,
+      "plummer_sigma": 6.52,
+      "rh_arcmin": 0.721,
+      "rh_err_arcmin": 0.722,
+      "rh_pc": 794.0,
+      "ellipticity": 0.47,
+      "ellipticity_err": 0.27,
+      "pa_deg": 91.6,
+      "n_star_mle": 25.8,
+      "n_star_err": 18.3,
+      "n_on_rgb": 23,
+      "n_bg_rgb": 6.3,
+      "n_on_null": 8,
+      "n_bg_null": 2.45,
+      "dm_trgb": 27.89,
+      "dist_mpc": 3.78,
+      "M_V_calibrated": -8.22,
+      "brightest_rgb_IE0": [
+        24.29,
+        24.34,
+        24.56,
+        24.79,
+        24.87
+      ],
+      "simbad_3am": [
+        {
+          "id": "HD  86120",
+          "otype": "SB*",
+          "sep_am": 2.97
+        }
+      ],
+      "vizier_dwarfs_3am": [],
+      "ned_nearest": [
+        {
+          "name": "WISEA J100005.46+741216.2",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.08
+        },
+        {
+          "name": "WISEA J100007.92+741219.4",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.12
+        },
+        {
+          "name": "WISEA J100006.40+741230.6",
+          "type": "",
+          "z": "0",
+          "sep_am": 0.26
+        }
+      ],
+      "gaia_dr4": {
+        "ok": true,
+        "n_1p5am": 7,
+        "core_0p6am": [
+          {
+            "sep_am": 0.38,
+            "ra": 150.01295,
+            "dec": 74.19931,
+            "G": 18.06,
+            "plx": 0.27,
+            "pmRA": -8.84,
+            "pmDE": -10.73
+          },
+          {
+            "sep_am": 0.59,
+            "ra": 150.00531,
+            "dec": 74.19649,
+            "G": 20.57,
+            "plx": 1.41,
+            "pmRA": 14.02,
+            "pmDE": -2.35
+          },
+          {
+            "sep_am": 0.6,
+            "ra": 150.02116,
+            "dec": 74.21406,
+            "G": 19.3,
+            "plx": 0.76,
+            "pmRA": 1.97,
+            "pmDE": -7.14
+          }
+        ],
+        "pm_std": [
+          8.58,
+          3.64
+        ]
+      },
+      "diagnostic_png": "plots/diag_POS2_LVDw_DR1_1.png",
+      "diffuse_vis_strict": {
+        "r_core_arcsec": 18.0,
+        "n_unmasked_core_px": 61537,
+        "diff_flux": 0.000205,
+        "snr": 1.91,
+        "mu_vis": 28.72
+      }
+    }
+  ]
+}
